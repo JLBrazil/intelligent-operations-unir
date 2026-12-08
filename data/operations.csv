@@ -1,0 +1,601 @@
+id,fecha,mes,region,sector,tipo_activo,gravedad,horas_indisponibilidad,horas_resolucion,coste_eur,sla_objetivo_h,cumple_sla
+I0001,2026-11-24,2026-11,Madrid,Finanzas,Plataforma digital,Media,1.43,4.79,193.49,12,1
+I0002,2026-10-07,2026-10,Madrid,Servicios TI,Servidor,Alta,0.23,0.66,128.93,4,1
+I0003,2026-01-14,2026-01,Barcelona,Finanzas,Plataforma digital,Baja,12.54,25.4,1571.96,24,0
+I0004,2026-05-23,2026-05,Sevilla,Telecomunicaciones,Nodo de red,Alta,1.9,4.34,239.31,4,0
+I0005,2026-06-22,2026-06,Madrid,Servicios TI,Servidor,Alta,1.09,2.47,197.75,4,1
+I0006,2026-01-23,2026-01,Valencia,Logística,Vehículo,Alta,2.72,5.85,461.23,4,0
+I0007,2026-11-18,2026-11,Valencia,Industria,Motor,Baja,1.82,7.33,371.52,24,1
+I0008,2026-05-29,2026-05,Bilbao,Energía,Transformador,Alta,1.34,2.59,334.66,4,1
+I0009,2026-03-25,2026-03,Barcelona,Energía,Transformador,Baja,8.54,9.98,1357.13,24,1
+I0010,2026-11-08,2026-11,Valencia,Logística,Vehículo,Baja,4.81,9.19,535.27,24,1
+I0011,2026-11-24,2026-11,Valencia,Energía,Transformador,Baja,8.86,12.01,617.34,24,1
+I0012,2026-01-17,2026-01,Sevilla,Servicios TI,Servidor,Media,1.39,1.66,287.76,12,1
+I0013,2026-06-11,2026-06,Madrid,Servicios TI,Servidor,Media,10.39,15.98,842.17,12,0
+I0014,2026-03-13,2026-03,Madrid,Logística,Vehículo,Baja,5.99,9.83,1206.19,24,1
+I0015,2026-07-24,2026-07,Barcelona,Energía,Transformador,Baja,13.14,18.02,2454.23,24,1
+I0016,2026-03-20,2026-03,Valencia,Finanzas,Plataforma digital,Media,5.13,10.94,815.04,12,1
+I0017,2026-08-28,2026-08,Barcelona,Logística,Vehículo,Alta,1.19,4.24,317.43,4,0
+I0018,2026-05-17,2026-05,Sevilla,Industria,Motor,Alta,0.66,2.11,133.32,4,1
+I0019,2026-05-15,2026-05,Bilbao,Energía,Transformador,Baja,26.63,32.9,2623.64,24,0
+I0020,2026-11-24,2026-11,Barcelona,Energía,Transformador,Alta,0.8,2.56,254.42,4,1
+I0021,2026-09-29,2026-09,Bilbao,Logística,Vehículo,Media,2.52,9.05,363.21,12,1
+I0022,2026-06-07,2026-06,Madrid,Energía,Transformador,Baja,8.87,34.12,1190.11,24,0
+I0023,2026-02-05,2026-02,Bilbao,Logística,Vehículo,Alta,0.64,1.21,184.78,4,1
+I0024,2026-05-16,2026-05,Barcelona,Logística,Vehículo,Media,14.78,17.38,2513.42,12,0
+I0025,2026-04-13,2026-04,Valencia,Servicios TI,Servidor,Baja,11.94,23.57,1623.98,24,1
+I0026,2026-03-03,2026-03,Madrid,Telecomunicaciones,Nodo de red,Media,0.51,0.87,170.52,12,1
+I0027,2026-01-04,2026-01,Madrid,Finanzas,Plataforma digital,Alta,1.47,1.76,363.05,4,1
+I0028,2026-02-06,2026-02,Barcelona,Industria,Motor,Baja,10.24,17.73,1723.07,24,1
+I0029,2026-10-20,2026-10,Valencia,Energía,Transformador,Media,4.88,14.63,414.95,12,0
+I0030,2026-08-09,2026-08,Barcelona,Servicios TI,Servidor,Media,3.72,15.62,650.63,12,0
+I0031,2026-11-27,2026-11,Madrid,Servicios TI,Servidor,Baja,10.08,12.55,979.97,24,1
+I0032,2026-04-08,2026-04,Barcelona,Energía,Transformador,Media,1.94,3.71,451.48,12,1
+I0033,2026-02-08,2026-02,Barcelona,Logística,Vehículo,Alta,0.7,0.78,222.78,4,1
+I0034,2026-02-17,2026-02,Bilbao,Energía,Transformador,Alta,1.47,2.74,364.16,4,1
+I0035,2026-01-31,2026-01,Madrid,Telecomunicaciones,Nodo de red,Media,3.85,5.14,555.27,12,1
+I0036,2026-08-05,2026-08,Valencia,Finanzas,Plataforma digital,Baja,12.98,24.0,1118.73,24,1
+I0037,2026-04-22,2026-04,Bilbao,Logística,Vehículo,Baja,14.29,19.75,937.03,24,1
+I0038,2026-10-27,2026-10,Barcelona,Logística,Vehículo,Alta,0.45,0.81,179.97,4,1
+I0039,2026-02-05,2026-02,Valencia,Finanzas,Plataforma digital,Alta,2.34,2.72,416.96,4,1
+I0040,2026-10-24,2026-10,Valencia,Logística,Vehículo,Alta,1.71,2.81,319.59,4,1
+I0041,2026-05-14,2026-05,Madrid,Finanzas,Plataforma digital,Media,2.23,4.68,436.18,12,1
+I0042,2026-06-03,2026-06,Barcelona,Telecomunicaciones,Nodo de red,Alta,2.71,3.02,640.41,4,1
+I0043,2026-02-07,2026-02,Barcelona,Logística,Vehículo,Media,1.25,2.82,175.4,12,1
+I0044,2026-05-06,2026-05,Barcelona,Energía,Transformador,Media,10.45,15.09,1581.3,12,0
+I0045,2026-09-28,2026-09,Madrid,Logística,Vehículo,Media,4.58,16.81,932.27,12,0
+I0046,2026-05-16,2026-05,Madrid,Telecomunicaciones,Nodo de red,Baja,7.87,20.14,1207.5,24,1
+I0047,2026-06-25,2026-06,Madrid,Finanzas,Plataforma digital,Media,3.51,9.34,753.65,12,1
+I0048,2026-01-27,2026-01,Madrid,Servicios TI,Servidor,Media,0.55,1.27,138.29,12,1
+I0049,2026-05-15,2026-05,Madrid,Servicios TI,Servidor,Baja,15.14,25.55,1111.07,24,0
+I0050,2026-03-18,2026-03,Barcelona,Industria,Motor,Baja,10.07,20.11,666.68,24,1
+I0051,2026-07-06,2026-07,Sevilla,Telecomunicaciones,Nodo de red,Media,1.57,4.18,202.71,12,1
+I0052,2026-10-14,2026-10,Sevilla,Servicios TI,Servidor,Baja,22.99,27.11,2065.89,24,0
+I0053,2026-03-25,2026-03,Bilbao,Energía,Transformador,Media,0.67,0.93,166.88,12,1
+I0054,2026-07-30,2026-07,Sevilla,Finanzas,Plataforma digital,Alta,1.48,1.97,198.0,4,1
+I0055,2026-01-20,2026-01,Sevilla,Energía,Transformador,Alta,2.61,4.99,349.98,4,0
+I0056,2026-04-27,2026-04,Madrid,Finanzas,Plataforma digital,Alta,1.06,2.69,164.04,4,1
+I0057,2026-05-23,2026-05,Barcelona,Logística,Vehículo,Media,9.8,12.39,1076.79,12,0
+I0058,2026-01-15,2026-01,Madrid,Industria,Motor,Alta,3.28,3.69,282.82,4,1
+I0059,2026-11-02,2026-11,Barcelona,Finanzas,Plataforma digital,Media,7.24,8.14,587.59,12,1
+I0060,2026-10-23,2026-10,Madrid,Telecomunicaciones,Nodo de red,Baja,9.01,15.98,1640.5,24,1
+I0061,2026-04-11,2026-04,Barcelona,Telecomunicaciones,Nodo de red,Baja,21.12,33.19,3257.61,24,0
+I0062,2026-03-05,2026-03,Valencia,Industria,Motor,Baja,5.58,11.48,715.81,24,1
+I0063,2026-06-01,2026-06,Barcelona,Energía,Transformador,Media,5.65,12.14,1016.54,12,0
+I0064,2026-03-31,2026-03,Valencia,Industria,Motor,Media,2.02,10.09,287.93,12,1
+I0065,2026-08-09,2026-08,Sevilla,Logística,Vehículo,Baja,6.08,11.94,1020.17,24,1
+I0066,2026-09-19,2026-09,Barcelona,Finanzas,Plataforma digital,Alta,1.64,4.12,345.31,4,0
+I0067,2026-11-14,2026-11,Barcelona,Energía,Transformador,Baja,8.81,11.52,735.23,24,1
+I0068,2026-01-24,2026-01,Madrid,Servicios TI,Servidor,Baja,7.7,30.67,963.68,24,0
+I0069,2026-11-19,2026-11,Valencia,Finanzas,Plataforma digital,Baja,6.78,14.13,589.08,24,1
+I0070,2026-01-03,2026-01,Sevilla,Telecomunicaciones,Nodo de red,Media,3.3,4.33,609.48,12,1
+I0071,2026-08-26,2026-08,Madrid,Energía,Transformador,Alta,2.29,3.01,443.81,4,1
+I0072,2026-10-14,2026-10,Valencia,Servicios TI,Servidor,Baja,24.26,29.43,2865.91,24,0
+I0073,2026-10-08,2026-10,Barcelona,Energía,Transformador,Baja,16.01,31.08,2705.89,24,0
+I0074,2026-11-23,2026-11,Madrid,Logística,Vehículo,Media,4.5,11.47,377.3,12,1
+I0075,2026-05-27,2026-05,Madrid,Industria,Motor,Media,4.14,16.13,400.67,12,0
+I0076,2026-07-16,2026-07,Valencia,Finanzas,Plataforma digital,Alta,0.41,0.85,153.87,4,1
+I0077,2026-08-01,2026-08,Madrid,Servicios TI,Servidor,Media,9.94,16.33,1634.02,12,0
+I0078,2026-10-22,2026-10,Barcelona,Telecomunicaciones,Nodo de red,Media,2.71,5.73,597.95,12,1
+I0079,2026-08-03,2026-08,Barcelona,Finanzas,Plataforma digital,Baja,23.94,28.9,3050.23,24,0
+I0080,2026-05-20,2026-05,Barcelona,Telecomunicaciones,Nodo de red,Media,4.31,6.38,576.89,12,1
+I0081,2026-03-26,2026-03,Sevilla,Energía,Transformador,Baja,16.25,19.46,2355.24,24,1
+I0082,2026-01-14,2026-01,Madrid,Servicios TI,Servidor,Alta,1.72,5.27,253.12,4,0
+I0083,2026-06-17,2026-06,Madrid,Industria,Motor,Media,6.43,13.82,1146.81,12,0
+I0084,2026-08-04,2026-08,Madrid,Telecomunicaciones,Nodo de red,Media,0.49,0.84,197.99,12,1
+I0085,2026-06-29,2026-06,Madrid,Telecomunicaciones,Nodo de red,Baja,0.43,1.93,137.45,24,1
+I0086,2026-01-11,2026-01,Valencia,Energía,Transformador,Alta,0.87,3.1,267.18,4,1
+I0087,2026-08-27,2026-08,Valencia,Industria,Motor,Alta,3.35,3.83,628.47,4,1
+I0088,2026-03-25,2026-03,Bilbao,Telecomunicaciones,Nodo de red,Baja,0.59,1.41,189.45,24,1
+I0089,2026-07-12,2026-07,Barcelona,Finanzas,Plataforma digital,Alta,0.63,0.92,190.77,4,1
+I0090,2026-02-22,2026-02,Valencia,Industria,Motor,Baja,6.21,21.81,1326.95,24,1
+I0091,2026-01-22,2026-01,Barcelona,Servicios TI,Servidor,Baja,7.57,13.66,865.97,24,1
+I0092,2026-08-04,2026-08,Sevilla,Telecomunicaciones,Nodo de red,Media,11.16,17.31,2045.26,12,0
+I0093,2026-03-20,2026-03,Barcelona,Finanzas,Plataforma digital,Baja,13.53,34.77,2416.74,24,0
+I0094,2026-10-03,2026-10,Sevilla,Servicios TI,Servidor,Media,9.19,14.95,1003.8,12,0
+I0095,2026-05-06,2026-05,Sevilla,Telecomunicaciones,Nodo de red,Media,5.91,15.93,807.46,12,0
+I0096,2026-11-09,2026-11,Valencia,Industria,Motor,Alta,1.38,3.22,269.92,4,1
+I0097,2026-07-01,2026-07,Sevilla,Industria,Motor,Media,10.99,15.91,1104.93,12,0
+I0098,2026-01-06,2026-01,Barcelona,Energía,Transformador,Alta,0.89,1.83,218.62,4,1
+I0099,2026-05-04,2026-05,Valencia,Finanzas,Plataforma digital,Baja,13.53,17.92,965.35,24,1
+I0100,2026-04-24,2026-04,Barcelona,Energía,Transformador,Media,5.55,12.12,838.27,12,0
+I0101,2026-06-26,2026-06,Barcelona,Finanzas,Plataforma digital,Baja,8.47,12.24,867.7,24,1
+I0102,2026-05-09,2026-05,Madrid,Finanzas,Plataforma digital,Alta,1.61,2.24,410.14,4,1
+I0103,2026-04-05,2026-04,Madrid,Finanzas,Plataforma digital,Media,3.27,5.34,636.38,12,1
+I0104,2026-11-02,2026-11,Madrid,Telecomunicaciones,Nodo de red,Alta,0.96,2.13,191.53,4,1
+I0105,2026-10-01,2026-10,Madrid,Telecomunicaciones,Nodo de red,Alta,2.44,3.54,268.22,4,1
+I0106,2026-09-09,2026-09,Madrid,Telecomunicaciones,Nodo de red,Baja,5.67,10.59,673.27,24,1
+I0107,2026-01-27,2026-01,Madrid,Servicios TI,Servidor,Alta,2.41,5.02,247.28,4,0
+I0108,2026-11-19,2026-11,Valencia,Energía,Transformador,Alta,4.29,4.96,369.31,4,0
+I0109,2026-05-08,2026-05,Madrid,Servicios TI,Servidor,Baja,13.71,21.66,2380.71,24,1
+I0110,2026-07-14,2026-07,Barcelona,Servicios TI,Servidor,Media,13.89,15.55,1430.76,12,0
+I0111,2026-11-14,2026-11,Madrid,Finanzas,Plataforma digital,Alta,1.97,5.71,260.86,4,0
+I0112,2026-02-11,2026-02,Madrid,Energía,Transformador,Baja,0.64,3.16,175.25,24,1
+I0113,2026-11-01,2026-11,Barcelona,Telecomunicaciones,Nodo de red,Alta,0.83,2.08,248.52,4,1
+I0114,2026-02-06,2026-02,Valencia,Industria,Motor,Baja,16.35,21.44,1402.65,24,1
+I0115,2026-02-28,2026-02,Barcelona,Finanzas,Plataforma digital,Alta,4.28,5.5,359.85,4,0
+I0116,2026-03-26,2026-03,Sevilla,Logística,Vehículo,Baja,25.14,29.76,3013.05,24,0
+I0117,2026-08-28,2026-08,Valencia,Finanzas,Plataforma digital,Media,9.36,17.0,1261.29,12,0
+I0118,2026-02-11,2026-02,Valencia,Servicios TI,Servidor,Baja,4.48,11.94,385.37,24,1
+I0119,2026-10-22,2026-10,Valencia,Telecomunicaciones,Nodo de red,Baja,17.9,29.66,3043.95,24,0
+I0120,2026-03-31,2026-03,Barcelona,Finanzas,Plataforma digital,Media,5.41,16.53,845.49,12,0
+I0121,2026-11-22,2026-11,Sevilla,Telecomunicaciones,Nodo de red,Media,2.86,6.59,530.49,12,1
+I0122,2026-03-24,2026-03,Barcelona,Finanzas,Plataforma digital,Media,4.77,5.54,920.61,12,1
+I0123,2026-10-09,2026-10,Madrid,Telecomunicaciones,Nodo de red,Media,1.38,4.92,328.92,12,1
+I0124,2026-09-21,2026-09,Sevilla,Telecomunicaciones,Nodo de red,Baja,16.41,31.36,1053.92,24,0
+I0125,2026-09-23,2026-09,Barcelona,Servicios TI,Servidor,Baja,3.82,16.19,444.02,24,1
+I0126,2026-03-09,2026-03,Bilbao,Servicios TI,Servidor,Baja,3.9,17.71,663.56,24,1
+I0127,2026-05-03,2026-05,Valencia,Industria,Motor,Baja,0.48,0.99,140.18,24,1
+I0128,2026-02-28,2026-02,Barcelona,Telecomunicaciones,Nodo de red,Baja,16.49,30.04,2697.02,24,0
+I0129,2026-09-18,2026-09,Valencia,Servicios TI,Servidor,Media,6.54,17.65,967.79,12,0
+I0130,2026-07-16,2026-07,Madrid,Logística,Vehículo,Baja,7.98,26.99,582.56,24,0
+I0131,2026-08-01,2026-08,Barcelona,Logística,Vehículo,Media,5.91,14.86,660.17,12,0
+I0132,2026-10-28,2026-10,Valencia,Finanzas,Plataforma digital,Media,8.02,15.64,1083.66,12,0
+I0133,2026-06-20,2026-06,Barcelona,Logística,Vehículo,Media,3.6,8.47,381.87,12,1
+I0134,2026-05-03,2026-05,Valencia,Energía,Transformador,Media,0.91,1.26,241.76,12,1
+I0135,2026-07-15,2026-07,Barcelona,Finanzas,Plataforma digital,Baja,19.31,35.32,1172.73,24,0
+I0136,2026-09-15,2026-09,Bilbao,Industria,Motor,Alta,2.7,5.31,448.01,4,0
+I0137,2026-08-22,2026-08,Madrid,Energía,Transformador,Media,13.83,15.74,946.73,12,0
+I0138,2026-05-16,2026-05,Barcelona,Finanzas,Plataforma digital,Media,9.45,11.87,1780.69,12,1
+I0139,2026-10-01,2026-10,Barcelona,Industria,Motor,Baja,19.03,26.01,3541.72,24,0
+I0140,2026-01-19,2026-01,Valencia,Energía,Transformador,Baja,9.95,24.8,937.02,24,0
+I0141,2026-02-16,2026-02,Barcelona,Telecomunicaciones,Nodo de red,Baja,6.89,25.49,616.44,24,0
+I0142,2026-06-03,2026-06,Bilbao,Telecomunicaciones,Nodo de red,Media,5.85,14.43,721.42,12,0
+I0143,2026-03-16,2026-03,Madrid,Servicios TI,Servidor,Baja,8.05,24.7,713.9,24,0
+I0144,2026-11-09,2026-11,Sevilla,Logística,Vehículo,Baja,7.59,9.05,642.44,24,1
+I0145,2026-08-25,2026-08,Valencia,Servicios TI,Servidor,Media,10.09,12.17,1308.66,12,0
+I0146,2026-05-28,2026-05,Valencia,Energía,Transformador,Alta,1.29,2.93,278.2,4,1
+I0147,2026-11-24,2026-11,Bilbao,Finanzas,Plataforma digital,Media,3.49,8.49,797.67,12,1
+I0148,2026-09-05,2026-09,Madrid,Servicios TI,Servidor,Baja,5.39,13.24,934.87,24,1
+I0149,2026-01-12,2026-01,Bilbao,Finanzas,Plataforma digital,Media,3.16,5.3,583.07,12,1
+I0150,2026-01-26,2026-01,Bilbao,Finanzas,Plataforma digital,Media,12.54,15.07,2186.17,12,0
+I0151,2026-04-28,2026-04,Valencia,Industria,Motor,Alta,2.54,4.0,485.23,4,1
+I0152,2026-03-12,2026-03,Valencia,Finanzas,Plataforma digital,Baja,1.43,1.9,178.66,24,1
+I0153,2026-07-06,2026-07,Valencia,Telecomunicaciones,Nodo de red,Media,3.05,6.22,344.36,12,1
+I0154,2026-10-04,2026-10,Sevilla,Industria,Motor,Baja,7.15,18.31,633.97,24,1
+I0155,2026-09-04,2026-09,Bilbao,Industria,Motor,Baja,23.96,31.4,2981.18,24,0
+I0156,2026-02-08,2026-02,Madrid,Energía,Transformador,Baja,23.22,26.21,4630.0,24,0
+I0157,2026-10-13,2026-10,Barcelona,Servicios TI,Servidor,Alta,0.56,1.95,158.96,4,1
+I0158,2026-05-15,2026-05,Valencia,Finanzas,Plataforma digital,Media,0.87,2.4,146.77,12,1
+I0159,2026-10-15,2026-10,Barcelona,Logística,Vehículo,Alta,2.62,4.06,413.46,4,0
+I0160,2026-06-04,2026-06,Valencia,Telecomunicaciones,Nodo de red,Alta,0.17,0.75,133.9,4,1
+I0161,2026-03-01,2026-03,Madrid,Logística,Vehículo,Alta,1.21,2.64,332.81,4,1
+I0162,2026-10-04,2026-10,Barcelona,Finanzas,Plataforma digital,Baja,2.94,5.99,290.67,24,1
+I0163,2026-09-08,2026-09,Valencia,Industria,Motor,Alta,1.51,4.3,276.22,4,0
+I0164,2026-05-01,2026-05,Sevilla,Telecomunicaciones,Nodo de red,Baja,11.25,13.54,1750.65,24,1
+I0165,2026-02-01,2026-02,Barcelona,Energía,Transformador,Alta,4.44,5.72,383.05,4,0
+I0166,2026-04-19,2026-04,Valencia,Logística,Vehículo,Alta,0.34,0.78,167.43,4,1
+I0167,2026-10-17,2026-10,Madrid,Logística,Vehículo,Alta,2.87,3.73,343.81,4,1
+I0168,2026-03-17,2026-03,Sevilla,Logística,Vehículo,Alta,1.8,2.03,456.63,4,1
+I0169,2026-10-04,2026-10,Madrid,Energía,Transformador,Alta,0.9,4.14,147.01,4,0
+I0170,2026-05-02,2026-05,Valencia,Telecomunicaciones,Nodo de red,Alta,0.57,1.96,164.49,4,1
+I0171,2026-02-28,2026-02,Valencia,Servicios TI,Servidor,Media,7.9,14.12,624.23,12,0
+I0172,2026-09-15,2026-09,Madrid,Logística,Vehículo,Alta,3.76,4.5,659.62,4,0
+I0173,2026-06-04,2026-06,Barcelona,Telecomunicaciones,Nodo de red,Alta,4.75,5.99,641.22,4,0
+I0174,2026-02-25,2026-02,Barcelona,Servicios TI,Servidor,Alta,2.32,5.45,267.62,4,0
+I0175,2026-03-06,2026-03,Madrid,Finanzas,Plataforma digital,Baja,8.54,19.97,1801.12,24,1
+I0176,2026-09-29,2026-09,Madrid,Logística,Vehículo,Baja,11.91,15.77,899.9,24,1
+I0177,2026-11-30,2026-11,Sevilla,Logística,Vehículo,Baja,15.64,31.22,2965.46,24,0
+I0178,2026-07-31,2026-07,Barcelona,Servicios TI,Servidor,Media,2.07,7.78,336.01,12,1
+I0179,2026-05-11,2026-05,Barcelona,Energía,Transformador,Baja,8.22,33.27,1536.57,24,0
+I0180,2026-02-17,2026-02,Barcelona,Finanzas,Plataforma digital,Baja,4.0,13.73,335.99,24,1
+I0181,2026-10-15,2026-10,Barcelona,Finanzas,Plataforma digital,Alta,2.24,2.76,528.22,4,1
+I0182,2026-08-05,2026-08,Sevilla,Finanzas,Plataforma digital,Alta,3.62,5.83,471.94,4,0
+I0183,2026-10-23,2026-10,Barcelona,Energía,Transformador,Baja,13.97,17.62,1532.16,24,1
+I0184,2026-10-12,2026-10,Barcelona,Industria,Motor,Baja,4.27,8.53,672.8,24,1
+I0185,2026-11-15,2026-11,Valencia,Finanzas,Plataforma digital,Baja,1.22,1.43,312.79,24,1
+I0186,2026-05-17,2026-05,Madrid,Industria,Motor,Baja,23.3,27.57,2491.83,24,0
+I0187,2026-04-03,2026-04,Sevilla,Logística,Vehículo,Baja,4.41,14.73,739.34,24,1
+I0188,2026-01-16,2026-01,Madrid,Logística,Vehículo,Alta,1.33,2.57,197.9,4,1
+I0189,2026-06-09,2026-06,Valencia,Logística,Vehículo,Baja,0.83,3.52,161.1,24,1
+I0190,2026-11-13,2026-11,Madrid,Telecomunicaciones,Nodo de red,Media,4.1,8.25,678.35,12,1
+I0191,2026-08-01,2026-08,Madrid,Logística,Vehículo,Alta,0.67,2.4,201.66,4,1
+I0192,2026-10-31,2026-10,Barcelona,Finanzas,Plataforma digital,Media,0.61,1.29,185.34,12,1
+I0193,2026-01-04,2026-01,Madrid,Energía,Transformador,Alta,1.89,4.7,228.52,4,0
+I0194,2026-09-12,2026-09,Valencia,Energía,Transformador,Alta,1.79,2.59,323.82,4,1
+I0195,2026-07-01,2026-07,Madrid,Finanzas,Plataforma digital,Alta,1.51,2.9,193.14,4,1
+I0196,2026-06-10,2026-06,Valencia,Logística,Vehículo,Media,6.36,12.92,527.88,12,0
+I0197,2026-01-11,2026-01,Bilbao,Energía,Transformador,Baja,11.49,16.83,1298.15,24,1
+I0198,2026-08-12,2026-08,Sevilla,Energía,Transformador,Media,6.13,10.81,770.41,12,1
+I0199,2026-06-08,2026-06,Valencia,Energía,Transformador,Media,3.58,14.13,619.04,12,0
+I0200,2026-09-29,2026-09,Barcelona,Industria,Motor,Media,10.23,13.23,1862.17,12,0
+I0201,2026-05-01,2026-05,Madrid,Industria,Motor,Alta,0.45,1.45,173.74,4,1
+I0202,2026-02-08,2026-02,Madrid,Finanzas,Plataforma digital,Media,5.13,8.62,802.4,12,1
+I0203,2026-10-17,2026-10,Valencia,Logística,Vehículo,Media,9.98,15.62,824.98,12,0
+I0204,2026-02-04,2026-02,Barcelona,Finanzas,Plataforma digital,Media,8.87,14.44,1011.76,12,0
+I0205,2026-02-07,2026-02,Madrid,Servicios TI,Servidor,Alta,0.63,0.81,138.75,4,1
+I0206,2026-02-16,2026-02,Valencia,Logística,Vehículo,Media,5.06,8.6,953.99,12,1
+I0207,2026-01-22,2026-01,Barcelona,Logística,Vehículo,Baja,4.48,7.18,660.92,24,1
+I0208,2026-02-01,2026-02,Barcelona,Industria,Motor,Baja,2.28,3.49,227.39,24,1
+I0209,2026-08-13,2026-08,Bilbao,Logística,Vehículo,Baja,10.07,22.15,1990.04,24,1
+I0210,2026-07-18,2026-07,Barcelona,Industria,Motor,Baja,16.34,21.72,2503.55,24,1
+I0211,2026-02-03,2026-02,Barcelona,Logística,Vehículo,Baja,5.35,14.22,1050.88,24,1
+I0212,2026-11-05,2026-11,Sevilla,Industria,Motor,Alta,1.11,3.71,213.75,4,1
+I0213,2026-07-20,2026-07,Madrid,Finanzas,Plataforma digital,Alta,1.02,2.2,272.12,4,1
+I0214,2026-03-07,2026-03,Valencia,Finanzas,Plataforma digital,Baja,8.73,32.89,1414.46,24,0
+I0215,2026-09-18,2026-09,Barcelona,Industria,Motor,Media,1.28,3.65,345.95,12,1
+I0216,2026-09-06,2026-09,Madrid,Energía,Transformador,Alta,0.73,0.92,147.57,4,1
+I0217,2026-10-04,2026-10,Sevilla,Logística,Vehículo,Alta,3.37,4.14,580.91,4,0
+I0218,2026-11-02,2026-11,Barcelona,Energía,Transformador,Alta,3.75,5.07,742.59,4,0
+I0219,2026-03-26,2026-03,Valencia,Telecomunicaciones,Nodo de red,Media,4.84,6.88,1045.92,12,1
+I0220,2026-11-09,2026-11,Madrid,Finanzas,Plataforma digital,Media,1.69,4.6,429.28,12,1
+I0221,2026-08-29,2026-08,Bilbao,Energía,Transformador,Media,7.41,12.37,960.22,12,0
+I0222,2026-05-25,2026-05,Sevilla,Logística,Vehículo,Baja,4.81,15.36,484.58,24,1
+I0223,2026-11-06,2026-11,Madrid,Industria,Motor,Alta,3.27,4.03,535.5,4,0
+I0224,2026-02-22,2026-02,Valencia,Logística,Vehículo,Alta,1.52,2.07,238.2,4,1
+I0225,2026-09-20,2026-09,Madrid,Servicios TI,Servidor,Alta,2.03,5.71,338.87,4,0
+I0226,2026-06-28,2026-06,Bilbao,Servicios TI,Servidor,Alta,1.24,2.68,233.83,4,1
+I0227,2026-02-11,2026-02,Barcelona,Telecomunicaciones,Nodo de red,Media,13.22,16.79,2049.87,12,0
+I0228,2026-03-16,2026-03,Madrid,Industria,Motor,Media,3.77,12.68,687.48,12,0
+I0229,2026-08-18,2026-08,Valencia,Telecomunicaciones,Nodo de red,Alta,1.5,1.91,298.48,4,1
+I0230,2026-11-08,2026-11,Barcelona,Telecomunicaciones,Nodo de red,Media,1.33,4.66,214.07,12,1
+I0231,2026-11-24,2026-11,Sevilla,Servicios TI,Servidor,Alta,0.93,1.11,229.75,4,1
+I0232,2026-01-09,2026-01,Valencia,Logística,Vehículo,Alta,1.8,4.45,190.42,4,0
+I0233,2026-06-30,2026-06,Madrid,Servicios TI,Servidor,Alta,1.08,4.15,311.89,4,0
+I0234,2026-02-04,2026-02,Bilbao,Logística,Vehículo,Baja,15.78,28.42,937.13,24,0
+I0235,2026-08-29,2026-08,Madrid,Servicios TI,Servidor,Media,1.04,4.94,275.01,12,1
+I0236,2026-06-26,2026-06,Madrid,Finanzas,Plataforma digital,Baja,2.54,4.18,515.29,24,1
+I0237,2026-03-10,2026-03,Madrid,Logística,Vehículo,Media,4.75,14.74,892.64,12,0
+I0238,2026-08-26,2026-08,Bilbao,Servicios TI,Servidor,Baja,2.05,6.97,422.68,24,1
+I0239,2026-08-23,2026-08,Madrid,Energía,Transformador,Alta,3.98,4.85,487.41,4,0
+I0240,2026-06-08,2026-06,Barcelona,Logística,Vehículo,Media,3.59,4.93,382.41,12,1
+I0241,2026-07-02,2026-07,Sevilla,Telecomunicaciones,Nodo de red,Baja,3.53,12.28,471.37,24,1
+I0242,2026-07-24,2026-07,Valencia,Servicios TI,Servidor,Media,9.6,17.54,1296.43,12,0
+I0243,2026-09-23,2026-09,Madrid,Telecomunicaciones,Nodo de red,Baja,7.81,15.57,1656.26,24,1
+I0244,2026-04-03,2026-04,Barcelona,Industria,Motor,Alta,0.62,0.94,159.5,4,1
+I0245,2026-11-05,2026-11,Valencia,Energía,Transformador,Baja,8.34,16.26,1426.24,24,1
+I0246,2026-06-30,2026-06,Valencia,Servicios TI,Servidor,Media,8.81,11.69,616.3,12,1
+I0247,2026-11-23,2026-11,Barcelona,Logística,Vehículo,Baja,21.34,24.62,1624.04,24,0
+I0248,2026-11-08,2026-11,Valencia,Servicios TI,Servidor,Alta,0.43,1.19,163.11,4,1
+I0249,2026-07-05,2026-07,Barcelona,Logística,Vehículo,Alta,2.59,3.83,598.12,4,1
+I0250,2026-07-10,2026-07,Barcelona,Telecomunicaciones,Nodo de red,Baja,2.46,5.39,339.01,24,1
+I0251,2026-05-23,2026-05,Madrid,Telecomunicaciones,Nodo de red,Alta,2.5,4.55,370.12,4,0
+I0252,2026-10-15,2026-10,Madrid,Industria,Motor,Baja,14.66,16.34,1460.98,24,1
+I0253,2026-09-09,2026-09,Madrid,Energía,Transformador,Alta,2.48,2.99,389.58,4,1
+I0254,2026-02-14,2026-02,Sevilla,Industria,Motor,Baja,3.15,12.83,513.68,24,1
+I0255,2026-06-03,2026-06,Sevilla,Finanzas,Plataforma digital,Baja,21.6,33.42,3751.58,24,0
+I0256,2026-09-18,2026-09,Madrid,Energía,Transformador,Alta,0.98,1.8,202.05,4,1
+I0257,2026-10-21,2026-10,Barcelona,Logística,Vehículo,Alta,1.01,3.87,197.36,4,1
+I0258,2026-09-03,2026-09,Barcelona,Servicios TI,Servidor,Baja,2.75,3.12,502.46,24,1
+I0259,2026-08-19,2026-08,Barcelona,Logística,Vehículo,Media,2.15,2.75,385.3,12,1
+I0260,2026-10-28,2026-10,Madrid,Energía,Transformador,Media,7.51,9.3,1412.06,12,1
+I0261,2026-09-23,2026-09,Madrid,Energía,Transformador,Alta,1.58,2.27,261.01,4,1
+I0262,2026-09-23,2026-09,Sevilla,Telecomunicaciones,Nodo de red,Media,3.43,3.94,412.71,12,1
+I0263,2026-11-17,2026-11,Madrid,Logística,Vehículo,Alta,1.04,3.26,298.89,4,1
+I0264,2026-03-20,2026-03,Madrid,Logística,Vehículo,Baja,14.19,32.52,2776.08,24,0
+I0265,2026-01-22,2026-01,Sevilla,Telecomunicaciones,Nodo de red,Alta,0.49,0.75,166.89,4,1
+I0266,2026-11-30,2026-11,Madrid,Logística,Vehículo,Media,2.5,11.32,558.37,12,1
+I0267,2026-10-07,2026-10,Madrid,Industria,Motor,Media,3.67,4.79,507.05,12,1
+I0268,2026-08-21,2026-08,Madrid,Telecomunicaciones,Nodo de red,Alta,1.57,2.92,226.55,4,1
+I0269,2026-11-07,2026-11,Madrid,Finanzas,Plataforma digital,Media,10.71,13.35,2202.44,12,0
+I0270,2026-03-08,2026-03,Sevilla,Logística,Vehículo,Baja,1.58,4.27,208.04,24,1
+I0271,2026-08-19,2026-08,Madrid,Telecomunicaciones,Nodo de red,Alta,0.98,2.1,239.46,4,1
+I0272,2026-05-08,2026-05,Bilbao,Energía,Transformador,Media,11.87,16.84,1031.5,12,0
+I0273,2026-03-23,2026-03,Barcelona,Logística,Vehículo,Media,3.84,9.23,305.35,12,1
+I0274,2026-07-21,2026-07,Barcelona,Energía,Transformador,Alta,0.87,3.71,180.22,4,1
+I0275,2026-11-02,2026-11,Sevilla,Finanzas,Plataforma digital,Baja,9.91,17.21,1854.82,24,1
+I0276,2026-08-09,2026-08,Madrid,Industria,Motor,Baja,6.51,13.49,469.68,24,1
+I0277,2026-01-27,2026-01,Valencia,Energía,Transformador,Media,2.56,10.18,421.63,12,1
+I0278,2026-10-09,2026-10,Madrid,Logística,Vehículo,Baja,6.44,22.19,515.39,24,1
+I0279,2026-07-11,2026-07,Sevilla,Industria,Motor,Baja,24.64,33.83,2067.72,24,0
+I0280,2026-09-18,2026-09,Barcelona,Telecomunicaciones,Nodo de red,Alta,0.5,0.71,185.3,4,1
+I0281,2026-09-23,2026-09,Barcelona,Logística,Vehículo,Baja,4.65,5.46,554.67,24,1
+I0282,2026-07-21,2026-07,Bilbao,Finanzas,Plataforma digital,Media,6.05,10.89,865.07,12,1
+I0283,2026-09-08,2026-09,Valencia,Industria,Motor,Media,6.77,14.78,1122.75,12,0
+I0284,2026-08-02,2026-08,Valencia,Finanzas,Plataforma digital,Baja,14.11,22.84,1367.5,24,1
+I0285,2026-10-24,2026-10,Valencia,Finanzas,Plataforma digital,Alta,1.18,3.71,270.34,4,1
+I0286,2026-11-14,2026-11,Sevilla,Servicios TI,Servidor,Alta,1.86,5.02,352.75,4,0
+I0287,2026-02-26,2026-02,Madrid,Servicios TI,Servidor,Media,3.83,7.83,408.64,12,1
+I0288,2026-09-14,2026-09,Sevilla,Servicios TI,Servidor,Baja,18.27,26.32,2434.95,24,0
+I0289,2026-10-15,2026-10,Barcelona,Finanzas,Plataforma digital,Media,4.07,9.7,409.23,12,1
+I0290,2026-09-30,2026-09,Barcelona,Industria,Motor,Baja,19.67,27.91,2981.58,24,0
+I0291,2026-05-16,2026-05,Valencia,Energía,Transformador,Alta,0.83,2.03,258.71,4,1
+I0292,2026-06-02,2026-06,Sevilla,Finanzas,Plataforma digital,Alta,2.33,4.3,384.19,4,0
+I0293,2026-10-14,2026-10,Bilbao,Finanzas,Plataforma digital,Media,3.33,5.54,537.82,12,1
+I0294,2026-07-22,2026-07,Sevilla,Energía,Transformador,Media,1.08,1.24,166.8,12,1
+I0295,2026-08-15,2026-08,Valencia,Finanzas,Plataforma digital,Media,3.31,4.24,400.12,12,1
+I0296,2026-10-15,2026-10,Valencia,Energía,Transformador,Alta,2.38,3.89,305.56,4,1
+I0297,2026-09-29,2026-09,Madrid,Energía,Transformador,Alta,0.45,1.05,154.39,4,1
+I0298,2026-03-12,2026-03,Madrid,Logística,Vehículo,Alta,2.34,2.74,525.32,4,1
+I0299,2026-09-02,2026-09,Valencia,Industria,Motor,Media,1.33,5.49,319.86,12,1
+I0300,2026-11-30,2026-11,Valencia,Logística,Vehículo,Baja,22.39,26.17,4286.58,24,0
+I0301,2026-03-31,2026-03,Barcelona,Energía,Transformador,Alta,2.86,5.98,455.52,4,0
+I0302,2026-05-29,2026-05,Sevilla,Telecomunicaciones,Nodo de red,Media,2.87,10.44,666.68,12,1
+I0303,2026-05-26,2026-05,Barcelona,Finanzas,Plataforma digital,Baja,15.72,19.11,1202.44,24,1
+I0304,2026-09-16,2026-09,Barcelona,Energía,Transformador,Alta,1.65,2.32,342.95,4,1
+I0305,2026-04-06,2026-04,Madrid,Industria,Motor,Media,7.62,10.44,681.59,12,1
+I0306,2026-11-24,2026-11,Sevilla,Servicios TI,Servidor,Baja,5.83,12.14,474.91,24,1
+I0307,2026-03-13,2026-03,Barcelona,Energía,Transformador,Alta,0.7,1.93,214.14,4,1
+I0308,2026-06-18,2026-06,Madrid,Finanzas,Plataforma digital,Baja,0.6,0.91,192.35,24,1
+I0309,2026-02-01,2026-02,Valencia,Servicios TI,Servidor,Media,2.24,3.3,522.16,12,1
+I0310,2026-06-09,2026-06,Valencia,Finanzas,Plataforma digital,Media,2.46,6.93,576.27,12,1
+I0311,2026-09-02,2026-09,Madrid,Finanzas,Plataforma digital,Baja,9.51,13.76,1877.6,24,1
+I0312,2026-10-03,2026-10,Sevilla,Energía,Transformador,Alta,2.62,4.24,540.44,4,0
+I0313,2026-09-27,2026-09,Barcelona,Finanzas,Plataforma digital,Media,1.11,1.87,165.78,12,1
+I0314,2026-10-08,2026-10,Bilbao,Energía,Transformador,Baja,6.16,19.55,1197.55,24,1
+I0315,2026-08-15,2026-08,Madrid,Energía,Transformador,Baja,5.59,21.2,807.45,24,1
+I0316,2026-01-29,2026-01,Barcelona,Logística,Vehículo,Media,2.04,8.49,343.49,12,1
+I0317,2026-06-07,2026-06,Valencia,Servicios TI,Servidor,Media,10.68,14.79,1560.45,12,0
+I0318,2026-01-24,2026-01,Barcelona,Finanzas,Plataforma digital,Alta,0.84,3.48,254.67,4,1
+I0319,2026-08-30,2026-08,Madrid,Servicios TI,Servidor,Alta,3.48,4.73,784.69,4,0
+I0320,2026-11-27,2026-11,Bilbao,Industria,Motor,Media,7.03,8.35,849.57,12,1
+I0321,2026-02-11,2026-02,Valencia,Finanzas,Plataforma digital,Baja,4.19,5.22,384.06,24,1
+I0322,2026-10-03,2026-10,Barcelona,Energía,Transformador,Baja,27.64,35.24,4617.12,24,0
+I0323,2026-06-02,2026-06,Barcelona,Finanzas,Plataforma digital,Baja,7.24,15.56,711.42,24,1
+I0324,2026-08-24,2026-08,Barcelona,Industria,Motor,Alta,4.0,5.66,367.71,4,0
+I0325,2026-08-03,2026-08,Valencia,Telecomunicaciones,Nodo de red,Alta,0.44,1.63,124.22,4,1
+I0326,2026-11-03,2026-11,Valencia,Telecomunicaciones,Nodo de red,Alta,2.2,4.57,287.33,4,0
+I0327,2026-04-22,2026-04,Sevilla,Telecomunicaciones,Nodo de red,Alta,1.32,3.27,327.53,4,1
+I0328,2026-10-22,2026-10,Madrid,Logística,Vehículo,Baja,10.81,29.55,2061.35,24,0
+I0329,2026-09-24,2026-09,Madrid,Industria,Motor,Media,1.36,1.57,347.46,12,1
+I0330,2026-03-31,2026-03,Valencia,Servicios TI,Servidor,Baja,15.93,18.09,3146.42,24,1
+I0331,2026-07-15,2026-07,Sevilla,Industria,Motor,Baja,4.65,15.28,595.08,24,1
+I0332,2026-10-03,2026-10,Barcelona,Energía,Transformador,Media,4.67,15.51,657.85,12,0
+I0333,2026-01-30,2026-01,Barcelona,Servicios TI,Servidor,Baja,9.11,19.31,903.95,24,1
+I0334,2026-06-19,2026-06,Valencia,Servicios TI,Servidor,Media,1.5,2.12,217.86,12,1
+I0335,2026-05-18,2026-05,Barcelona,Logística,Vehículo,Baja,0.48,1.9,181.93,24,1
+I0336,2026-10-28,2026-10,Valencia,Logística,Vehículo,Alta,2.54,3.14,353.86,4,1
+I0337,2026-01-08,2026-01,Madrid,Energía,Transformador,Baja,4.19,4.66,610.5,24,1
+I0338,2026-05-05,2026-05,Valencia,Finanzas,Plataforma digital,Alta,0.98,2.68,196.28,4,1
+I0339,2026-05-25,2026-05,Barcelona,Logística,Vehículo,Baja,5.08,13.25,744.77,24,1
+I0340,2026-09-12,2026-09,Barcelona,Finanzas,Plataforma digital,Media,5.87,13.83,572.35,12,0
+I0341,2026-06-10,2026-06,Barcelona,Logística,Vehículo,Alta,0.97,4.58,229.01,4,0
+I0342,2026-10-27,2026-10,Valencia,Servicios TI,Servidor,Media,1.37,3.17,246.56,12,1
+I0343,2026-05-06,2026-05,Barcelona,Finanzas,Plataforma digital,Baja,9.16,12.48,1229.37,24,1
+I0344,2026-11-25,2026-11,Valencia,Servicios TI,Servidor,Alta,2.02,4.53,243.41,4,0
+I0345,2026-10-07,2026-10,Barcelona,Logística,Vehículo,Baja,19.54,34.48,3536.31,24,0
+I0346,2026-02-08,2026-02,Bilbao,Finanzas,Plataforma digital,Alta,2.3,4.7,505.68,4,0
+I0347,2026-04-29,2026-04,Madrid,Energía,Transformador,Alta,0.88,1.7,151.98,4,1
+I0348,2026-11-23,2026-11,Valencia,Logística,Vehículo,Media,2.54,12.04,429.77,12,0
+I0349,2026-07-30,2026-07,Madrid,Logística,Vehículo,Baja,9.06,10.25,576.3,24,1
+I0350,2026-08-09,2026-08,Sevilla,Energía,Transformador,Alta,3.15,5.55,371.36,4,0
+I0351,2026-11-14,2026-11,Barcelona,Industria,Motor,Media,3.68,14.41,813.53,12,0
+I0352,2026-08-24,2026-08,Barcelona,Finanzas,Plataforma digital,Alta,1.68,2.15,204.32,4,1
+I0353,2026-11-29,2026-11,Sevilla,Telecomunicaciones,Nodo de red,Media,4.19,7.14,344.77,12,1
+I0354,2026-01-05,2026-01,Valencia,Telecomunicaciones,Nodo de red,Media,9.96,15.29,1092.92,12,0
+I0355,2026-02-18,2026-02,Sevilla,Telecomunicaciones,Nodo de red,Alta,1.34,1.66,345.4,4,1
+I0356,2026-09-01,2026-09,Madrid,Telecomunicaciones,Nodo de red,Baja,27.67,33.36,3822.35,24,0
+I0357,2026-01-17,2026-01,Madrid,Industria,Motor,Alta,3.54,5.79,676.45,4,0
+I0358,2026-07-23,2026-07,Bilbao,Industria,Motor,Alta,2.15,3.6,481.45,4,1
+I0359,2026-10-04,2026-10,Barcelona,Finanzas,Plataforma digital,Alta,3.31,4.85,304.44,4,0
+I0360,2026-06-27,2026-06,Madrid,Servicios TI,Servidor,Alta,2.24,5.11,470.39,4,0
+I0361,2026-11-01,2026-11,Barcelona,Industria,Motor,Alta,2.99,3.99,451.57,4,1
+I0362,2026-04-27,2026-04,Barcelona,Servicios TI,Servidor,Media,2.29,3.75,345.05,12,1
+I0363,2026-11-13,2026-11,Madrid,Energía,Transformador,Baja,1.21,3.11,229.47,24,1
+I0364,2026-11-21,2026-11,Madrid,Servicios TI,Servidor,Media,1.8,6.81,444.6,12,1
+I0365,2026-08-16,2026-08,Barcelona,Industria,Motor,Alta,0.41,1.23,148.1,4,1
+I0366,2026-10-12,2026-10,Barcelona,Telecomunicaciones,Nodo de red,Alta,0.58,0.99,180.93,4,1
+I0367,2026-06-16,2026-06,Sevilla,Telecomunicaciones,Nodo de red,Media,5.77,7.74,1015.85,12,1
+I0368,2026-10-14,2026-10,Bilbao,Energía,Transformador,Baja,12.91,19.0,1073.74,24,1
+I0369,2026-05-18,2026-05,Madrid,Servicios TI,Servidor,Alta,0.43,0.85,148.66,4,1
+I0370,2026-09-05,2026-09,Sevilla,Industria,Motor,Media,11.99,17.02,1591.2,12,0
+I0371,2026-11-12,2026-11,Madrid,Telecomunicaciones,Nodo de red,Alta,1.88,2.18,287.69,4,1
+I0372,2026-11-14,2026-11,Barcelona,Industria,Motor,Media,4.9,6.36,976.74,12,1
+I0373,2026-11-01,2026-11,Madrid,Industria,Motor,Baja,11.62,34.13,1228.62,24,0
+I0374,2026-07-23,2026-07,Bilbao,Industria,Motor,Baja,13.69,25.17,1967.07,24,0
+I0375,2026-05-05,2026-05,Barcelona,Industria,Motor,Media,5.87,6.89,569.42,12,1
+I0376,2026-10-07,2026-10,Madrid,Logística,Vehículo,Alta,3.0,5.74,568.77,4,0
+I0377,2026-08-13,2026-08,Sevilla,Finanzas,Plataforma digital,Alta,3.78,5.0,520.98,4,0
+I0378,2026-09-13,2026-09,Madrid,Industria,Motor,Alta,0.58,1.89,165.81,4,1
+I0379,2026-07-13,2026-07,Madrid,Logística,Vehículo,Media,6.14,10.69,1257.54,12,1
+I0380,2026-08-03,2026-08,Barcelona,Industria,Motor,Baja,18.59,32.29,2809.07,24,0
+I0381,2026-02-13,2026-02,Madrid,Energía,Transformador,Baja,7.63,24.1,1182.71,24,0
+I0382,2026-10-16,2026-10,Bilbao,Finanzas,Plataforma digital,Baja,10.68,14.69,2181.08,24,1
+I0383,2026-08-09,2026-08,Madrid,Telecomunicaciones,Nodo de red,Media,3.17,4.39,523.83,12,1
+I0384,2026-10-22,2026-10,Madrid,Industria,Motor,Media,5.81,8.6,992.22,12,1
+I0385,2026-03-19,2026-03,Barcelona,Telecomunicaciones,Nodo de red,Media,1.14,2.33,321.46,12,1
+I0386,2026-03-01,2026-03,Sevilla,Finanzas,Plataforma digital,Alta,1.07,2.42,279.38,4,1
+I0387,2026-09-24,2026-09,Barcelona,Servicios TI,Servidor,Alta,2.0,2.91,295.67,4,1
+I0388,2026-06-03,2026-06,Madrid,Finanzas,Plataforma digital,Alta,0.27,0.62,117.93,4,1
+I0389,2026-03-26,2026-03,Bilbao,Finanzas,Plataforma digital,Alta,1.96,3.34,295.31,4,1
+I0390,2026-08-07,2026-08,Bilbao,Energía,Transformador,Media,3.81,11.52,666.15,12,1
+I0391,2026-07-22,2026-07,Madrid,Logística,Vehículo,Alta,1.49,2.97,175.49,4,1
+I0392,2026-04-20,2026-04,Madrid,Finanzas,Plataforma digital,Alta,2.8,3.68,465.49,4,1
+I0393,2026-07-07,2026-07,Barcelona,Servicios TI,Servidor,Alta,1.56,1.94,301.49,4,1
+I0394,2026-11-24,2026-11,Madrid,Servicios TI,Servidor,Baja,4.04,14.44,515.3,24,1
+I0395,2026-08-23,2026-08,Valencia,Finanzas,Plataforma digital,Baja,24.38,28.92,3477.25,24,0
+I0396,2026-03-10,2026-03,Madrid,Energía,Transformador,Media,1.18,2.55,184.02,12,1
+I0397,2026-07-18,2026-07,Barcelona,Energía,Transformador,Baja,4.66,14.12,777.22,24,1
+I0398,2026-11-27,2026-11,Bilbao,Energía,Transformador,Baja,2.58,6.42,301.41,24,1
+I0399,2026-08-19,2026-08,Valencia,Industria,Motor,Alta,1.07,3.17,215.12,4,1
+I0400,2026-10-15,2026-10,Barcelona,Servicios TI,Servidor,Media,6.13,12.48,1178.78,12,0
+I0401,2026-09-08,2026-09,Madrid,Logística,Vehículo,Alta,1.73,4.88,194.98,4,0
+I0402,2026-04-26,2026-04,Barcelona,Energía,Transformador,Media,7.7,10.4,1057.09,12,1
+I0403,2026-09-19,2026-09,Madrid,Telecomunicaciones,Nodo de red,Media,10.91,14.06,1245.87,12,0
+I0404,2026-01-22,2026-01,Sevilla,Servicios TI,Servidor,Baja,4.11,8.26,759.24,24,1
+I0405,2026-05-07,2026-05,Madrid,Telecomunicaciones,Nodo de red,Media,4.1,5.1,358.49,12,1
+I0406,2026-03-02,2026-03,Sevilla,Energía,Transformador,Alta,3.03,4.96,410.86,4,0
+I0407,2026-11-09,2026-11,Valencia,Energía,Transformador,Baja,1.87,5.44,251.55,24,1
+I0408,2026-01-31,2026-01,Valencia,Logística,Vehículo,Media,3.48,10.95,785.04,12,1
+I0409,2026-05-30,2026-05,Madrid,Industria,Motor,Baja,23.97,35.48,1640.88,24,0
+I0410,2026-07-30,2026-07,Bilbao,Industria,Motor,Baja,4.03,5.0,452.43,24,1
+I0411,2026-06-14,2026-06,Sevilla,Finanzas,Plataforma digital,Media,5.48,9.07,594.89,12,1
+I0412,2026-08-01,2026-08,Barcelona,Telecomunicaciones,Nodo de red,Baja,21.19,28.71,2439.96,24,0
+I0413,2026-05-23,2026-05,Valencia,Industria,Motor,Media,7.35,17.13,470.23,12,0
+I0414,2026-02-17,2026-02,Valencia,Servicios TI,Servidor,Baja,10.85,24.08,745.57,24,0
+I0415,2026-10-01,2026-10,Barcelona,Servicios TI,Servidor,Alta,1.37,3.22,226.78,4,1
+I0416,2026-10-08,2026-10,Valencia,Logística,Vehículo,Media,11.81,14.3,2040.83,12,0
+I0417,2026-01-24,2026-01,Madrid,Servicios TI,Servidor,Alta,0.94,1.18,209.22,4,1
+I0418,2026-01-01,2026-01,Bilbao,Servicios TI,Servidor,Alta,5.0,5.98,1011.61,4,0
+I0419,2026-06-04,2026-06,Madrid,Industria,Motor,Alta,1.54,4.1,262.9,4,0
+I0420,2026-11-29,2026-11,Madrid,Servicios TI,Servidor,Baja,7.83,11.35,766.5,24,1
+I0421,2026-02-16,2026-02,Valencia,Telecomunicaciones,Nodo de red,Alta,0.91,3.12,176.38,4,1
+I0422,2026-08-16,2026-08,Madrid,Finanzas,Plataforma digital,Media,13.2,14.8,1596.18,12,0
+I0423,2026-03-09,2026-03,Barcelona,Energía,Transformador,Media,1.57,2.06,202.8,12,1
+I0424,2026-07-08,2026-07,Sevilla,Energía,Transformador,Media,10.21,14.04,814.41,12,0
+I0425,2026-03-15,2026-03,Madrid,Logística,Vehículo,Alta,1.22,3.86,225.27,4,1
+I0426,2026-04-20,2026-04,Valencia,Energía,Transformador,Media,5.75,11.28,574.87,12,1
+I0427,2026-02-21,2026-02,Madrid,Telecomunicaciones,Nodo de red,Baja,11.79,26.42,1448.87,24,0
+I0428,2026-03-13,2026-03,Madrid,Finanzas,Plataforma digital,Alta,1.15,1.86,281.9,4,1
+I0429,2026-05-26,2026-05,Sevilla,Finanzas,Plataforma digital,Alta,3.41,5.16,424.79,4,0
+I0430,2026-09-23,2026-09,Valencia,Energía,Transformador,Baja,9.4,14.41,1675.16,24,1
+I0431,2026-05-03,2026-05,Barcelona,Telecomunicaciones,Nodo de red,Alta,2.0,3.25,358.49,4,1
+I0432,2026-01-07,2026-01,Bilbao,Industria,Motor,Alta,2.07,2.63,334.18,4,1
+I0433,2026-10-07,2026-10,Valencia,Servicios TI,Servidor,Alta,0.15,0.59,113.4,4,1
+I0434,2026-01-21,2026-01,Bilbao,Servicios TI,Servidor,Baja,7.46,10.67,1331.4,24,1
+I0435,2026-08-05,2026-08,Valencia,Telecomunicaciones,Nodo de red,Baja,12.34,19.55,1230.59,24,1
+I0436,2026-06-08,2026-06,Madrid,Energía,Transformador,Alta,1.63,3.45,336.58,4,1
+I0437,2026-11-29,2026-11,Valencia,Telecomunicaciones,Nodo de red,Media,9.05,12.73,1701.58,12,0
+I0438,2026-01-30,2026-01,Madrid,Servicios TI,Servidor,Alta,1.87,2.99,280.26,4,1
+I0439,2026-03-31,2026-03,Madrid,Finanzas,Plataforma digital,Alta,1.37,4.36,364.34,4,0
+I0440,2026-09-25,2026-09,Barcelona,Finanzas,Plataforma digital,Media,0.99,3.42,265.5,12,1
+I0441,2026-05-18,2026-05,Valencia,Telecomunicaciones,Nodo de red,Alta,1.17,2.34,250.44,4,1
+I0442,2026-05-15,2026-05,Valencia,Logística,Vehículo,Baja,1.68,3.24,274.75,24,1
+I0443,2026-09-13,2026-09,Sevilla,Energía,Transformador,Media,2.41,3.25,543.78,12,1
+I0444,2026-03-01,2026-03,Madrid,Logística,Vehículo,Alta,0.59,0.74,151.14,4,1
+I0445,2026-08-30,2026-08,Barcelona,Energía,Transformador,Alta,4.5,5.62,698.18,4,0
+I0446,2026-08-03,2026-08,Madrid,Energía,Transformador,Media,7.01,16.53,1319.04,12,0
+I0447,2026-10-20,2026-10,Barcelona,Logística,Vehículo,Baja,10.59,32.52,1907.19,24,0
+I0448,2026-01-24,2026-01,Bilbao,Telecomunicaciones,Nodo de red,Media,11.61,15.66,1221.58,12,0
+I0449,2026-02-14,2026-02,Barcelona,Telecomunicaciones,Nodo de red,Media,2.38,4.01,327.5,12,1
+I0450,2026-11-15,2026-11,Madrid,Industria,Motor,Baja,31.45,35.0,5332.74,24,0
+I0451,2026-10-07,2026-10,Sevilla,Energía,Transformador,Alta,0.26,0.54,122.09,4,1
+I0452,2026-06-27,2026-06,Valencia,Finanzas,Plataforma digital,Alta,1.15,5.73,270.88,4,0
+I0453,2026-06-07,2026-06,Madrid,Logística,Vehículo,Alta,2.45,2.81,579.92,4,1
+I0454,2026-03-14,2026-03,Valencia,Telecomunicaciones,Nodo de red,Alta,4.61,5.57,689.91,4,0
+I0455,2026-07-10,2026-07,Barcelona,Finanzas,Plataforma digital,Alta,2.04,3.69,396.99,4,1
+I0456,2026-07-21,2026-07,Madrid,Logística,Vehículo,Alta,2.53,2.89,316.35,4,1
+I0457,2026-05-14,2026-05,Sevilla,Servicios TI,Servidor,Baja,12.86,30.03,1616.37,24,0
+I0458,2026-04-30,2026-04,Madrid,Energía,Transformador,Alta,2.92,4.79,314.07,4,0
+I0459,2026-03-26,2026-03,Barcelona,Industria,Motor,Media,1.18,2.61,295.35,12,1
+I0460,2026-08-20,2026-08,Madrid,Industria,Motor,Alta,0.77,1.0,173.64,4,1
+I0461,2026-11-05,2026-11,Madrid,Industria,Motor,Alta,0.37,1.0,138.24,4,1
+I0462,2026-09-20,2026-09,Madrid,Industria,Motor,Media,4.78,14.85,1021.65,12,0
+I0463,2026-08-20,2026-08,Barcelona,Logística,Vehículo,Alta,0.28,1.02,147.34,4,1
+I0464,2026-03-04,2026-03,Madrid,Energía,Transformador,Alta,0.76,1.59,216.24,4,1
+I0465,2026-11-27,2026-11,Madrid,Logística,Vehículo,Media,4.18,16.56,934.22,12,0
+I0466,2026-04-12,2026-04,Bilbao,Servicios TI,Servidor,Alta,0.8,1.01,237.07,4,1
+I0467,2026-03-04,2026-03,Madrid,Servicios TI,Servidor,Alta,0.85,1.42,247.26,4,1
+I0468,2026-07-22,2026-07,Barcelona,Servicios TI,Servidor,Baja,7.01,15.65,1405.58,24,1
+I0469,2026-05-21,2026-05,Madrid,Energía,Transformador,Alta,2.45,3.88,460.37,4,1
+I0470,2026-09-13,2026-09,Barcelona,Logística,Vehículo,Media,0.62,1.57,143.76,12,1
+I0471,2026-04-13,2026-04,Valencia,Logística,Vehículo,Alta,3.02,3.97,611.07,4,1
+I0472,2026-07-15,2026-07,Sevilla,Industria,Motor,Media,5.41,10.03,1111.14,12,1
+I0473,2026-09-15,2026-09,Barcelona,Industria,Motor,Alta,0.4,0.64,121.76,4,1
+I0474,2026-05-24,2026-05,Madrid,Servicios TI,Servidor,Baja,8.03,13.19,781.86,24,1
+I0475,2026-03-23,2026-03,Madrid,Finanzas,Plataforma digital,Alta,1.52,1.97,385.14,4,1
+I0476,2026-01-29,2026-01,Sevilla,Energía,Transformador,Baja,23.16,30.55,2490.59,24,0
+I0477,2026-03-30,2026-03,Madrid,Logística,Vehículo,Media,10.06,14.61,1982.2,12,0
+I0478,2026-01-15,2026-01,Valencia,Industria,Motor,Baja,12.19,20.51,1053.69,24,1
+I0479,2026-09-10,2026-09,Barcelona,Energía,Transformador,Media,0.28,1.16,139.27,12,1
+I0480,2026-01-11,2026-01,Barcelona,Telecomunicaciones,Nodo de red,Media,5.65,16.56,493.09,12,0
+I0481,2026-04-01,2026-04,Bilbao,Industria,Motor,Alta,0.38,0.62,171.28,4,1
+I0482,2026-02-26,2026-02,Sevilla,Industria,Motor,Alta,2.19,2.55,339.45,4,1
+I0483,2026-02-21,2026-02,Barcelona,Industria,Motor,Alta,4.18,5.87,582.92,4,0
+I0484,2026-11-24,2026-11,Bilbao,Finanzas,Plataforma digital,Media,3.12,3.55,580.59,12,1
+I0485,2026-11-11,2026-11,Sevilla,Energía,Transformador,Baja,6.91,21.41,763.52,24,1
+I0486,2026-05-31,2026-05,Madrid,Finanzas,Plataforma digital,Alta,4.94,5.72,637.18,4,0
+I0487,2026-10-18,2026-10,Madrid,Logística,Vehículo,Media,14.58,16.62,1312.1,12,0
+I0488,2026-10-17,2026-10,Madrid,Servicios TI,Servidor,Alta,0.59,2.32,160.19,4,1
+I0489,2026-06-13,2026-06,Madrid,Telecomunicaciones,Nodo de red,Baja,17.26,24.29,1832.26,24,0
+I0490,2026-01-06,2026-01,Madrid,Energía,Transformador,Baja,1.1,2.91,172.83,24,1
+I0491,2026-01-01,2026-01,Madrid,Servicios TI,Servidor,Baja,4.87,15.4,645.94,24,1
+I0492,2026-07-13,2026-07,Barcelona,Servicios TI,Servidor,Alta,3.81,5.06,620.86,4,0
+I0493,2026-04-26,2026-04,Madrid,Telecomunicaciones,Nodo de red,Alta,0.9,2.12,273.47,4,1
+I0494,2026-02-07,2026-02,Barcelona,Servicios TI,Servidor,Alta,2.64,4.53,587.66,4,0
+I0495,2026-02-17,2026-02,Barcelona,Logística,Vehículo,Media,6.44,12.83,1053.41,12,0
+I0496,2026-11-07,2026-11,Sevilla,Energía,Transformador,Alta,0.36,1.06,128.26,4,1
+I0497,2026-10-11,2026-10,Valencia,Finanzas,Plataforma digital,Baja,3.94,9.92,437.39,24,1
+I0498,2026-01-26,2026-01,Barcelona,Logística,Vehículo,Media,1.44,3.19,264.36,12,1
+I0499,2026-05-31,2026-05,Sevilla,Finanzas,Plataforma digital,Baja,4.7,17.55,480.9,24,1
+I0500,2026-11-23,2026-11,Madrid,Telecomunicaciones,Nodo de red,Media,6.35,15.27,796.09,12,0
+I0501,2026-09-08,2026-09,Sevilla,Industria,Motor,Alta,1.9,4.03,300.74,4,0
+I0502,2026-07-15,2026-07,Barcelona,Servicios TI,Servidor,Alta,1.02,1.95,185.62,4,1
+I0503,2026-05-18,2026-05,Barcelona,Energía,Transformador,Baja,6.29,24.2,738.87,24,0
+I0504,2026-10-05,2026-10,Barcelona,Logística,Vehículo,Alta,2.79,3.54,582.0,4,1
+I0505,2026-08-03,2026-08,Bilbao,Finanzas,Plataforma digital,Media,3.84,10.52,464.14,12,1
+I0506,2026-07-22,2026-07,Bilbao,Finanzas,Plataforma digital,Alta,2.71,3.26,560.88,4,1
+I0507,2026-11-14,2026-11,Madrid,Servicios TI,Servidor,Alta,1.81,5.72,248.03,4,0
+I0508,2026-04-09,2026-04,Madrid,Servicios TI,Servidor,Alta,3.0,5.94,698.77,4,0
+I0509,2026-11-18,2026-11,Madrid,Logística,Vehículo,Media,4.32,6.1,839.16,12,1
+I0510,2026-02-14,2026-02,Barcelona,Servicios TI,Servidor,Baja,4.75,12.08,663.94,24,1
+I0511,2026-01-07,2026-01,Sevilla,Logística,Vehículo,Baja,9.41,19.05,1155.49,24,1
+I0512,2026-03-17,2026-03,Barcelona,Logística,Vehículo,Alta,3.32,5.59,316.29,4,0
+I0513,2026-05-27,2026-05,Sevilla,Industria,Motor,Media,3.37,5.12,557.66,12,1
+I0514,2026-08-31,2026-08,Madrid,Industria,Motor,Media,1.89,3.02,391.15,12,1
+I0515,2026-01-20,2026-01,Barcelona,Industria,Motor,Baja,6.45,8.93,1313.41,24,1
+I0516,2026-07-10,2026-07,Madrid,Industria,Motor,Media,2.94,5.41,554.02,12,1
+I0517,2026-02-20,2026-02,Bilbao,Energía,Transformador,Alta,1.55,2.15,357.46,4,1
+I0518,2026-06-14,2026-06,Madrid,Servicios TI,Servidor,Baja,7.77,23.42,734.88,24,1
+I0519,2026-07-28,2026-07,Valencia,Logística,Vehículo,Media,8.34,14.87,715.87,12,0
+I0520,2026-06-09,2026-06,Valencia,Servicios TI,Servidor,Alta,2.72,4.79,468.02,4,0
+I0521,2026-03-30,2026-03,Madrid,Energía,Transformador,Alta,0.97,1.87,282.07,4,1
+I0522,2026-04-12,2026-04,Madrid,Servicios TI,Servidor,Baja,12.35,14.59,1979.38,24,1
+I0523,2026-05-04,2026-05,Barcelona,Logística,Vehículo,Media,2.92,3.61,503.05,12,1
+I0524,2026-06-29,2026-06,Barcelona,Industria,Motor,Baja,7.9,30.0,527.53,24,0
+I0525,2026-01-26,2026-01,Madrid,Logística,Vehículo,Alta,3.4,5.21,615.62,4,0
+I0526,2026-05-18,2026-05,Valencia,Logística,Vehículo,Alta,4.61,5.26,802.24,4,0
+I0527,2026-08-31,2026-08,Bilbao,Finanzas,Plataforma digital,Alta,0.78,3.81,168.53,4,1
+I0528,2026-06-06,2026-06,Valencia,Finanzas,Plataforma digital,Baja,8.5,10.28,1610.77,24,1
+I0529,2026-08-24,2026-08,Madrid,Servicios TI,Servidor,Media,9.6,12.35,1151.9,12,0
+I0530,2026-02-22,2026-02,Madrid,Finanzas,Plataforma digital,Media,6.36,10.33,687.67,12,1
+I0531,2026-02-25,2026-02,Barcelona,Industria,Motor,Media,9.4,11.71,938.22,12,1
+I0532,2026-11-30,2026-11,Madrid,Energía,Transformador,Baja,22.96,27.67,4021.9,24,0
+I0533,2026-11-04,2026-11,Barcelona,Industria,Motor,Baja,1.19,5.47,248.28,24,1
+I0534,2026-06-01,2026-06,Madrid,Servicios TI,Servidor,Media,1.64,7.29,356.18,12,1
+I0535,2026-10-20,2026-10,Sevilla,Industria,Motor,Baja,17.57,25.82,2660.78,24,0
+I0536,2026-09-01,2026-09,Bilbao,Finanzas,Plataforma digital,Media,7.43,9.38,1408.39,12,1
+I0537,2026-10-13,2026-10,Madrid,Telecomunicaciones,Nodo de red,Media,1.04,2.74,278.1,12,1
+I0538,2026-04-04,2026-04,Bilbao,Industria,Motor,Baja,1.65,3.67,366.69,24,1
+I0539,2026-06-07,2026-06,Barcelona,Industria,Motor,Media,2.05,5.06,464.25,12,1
+I0540,2026-08-29,2026-08,Madrid,Finanzas,Plataforma digital,Baja,13.39,21.1,1717.95,24,1
+I0541,2026-04-10,2026-04,Barcelona,Finanzas,Plataforma digital,Media,4.78,9.77,963.4,12,1
+I0542,2026-03-19,2026-03,Madrid,Energía,Transformador,Media,4.59,7.66,953.71,12,1
+I0543,2026-08-23,2026-08,Madrid,Finanzas,Plataforma digital,Alta,2.59,4.78,474.66,4,0
+I0544,2026-04-01,2026-04,Madrid,Telecomunicaciones,Nodo de red,Alta,1.04,2.99,272.67,4,1
+I0545,2026-10-23,2026-10,Sevilla,Servicios TI,Servidor,Alta,0.61,1.21,169.79,4,1
+I0546,2026-08-08,2026-08,Bilbao,Servicios TI,Servidor,Alta,0.24,0.71,125.43,4,1
+I0547,2026-01-08,2026-01,Sevilla,Logística,Vehículo,Alta,0.12,0.6,119.2,4,1
+I0548,2026-04-26,2026-04,Valencia,Industria,Motor,Media,1.29,2.76,278.41,12,1
+I0549,2026-03-27,2026-03,Madrid,Telecomunicaciones,Nodo de red,Media,8.88,17.1,1237.02,12,0
+I0550,2026-09-26,2026-09,Barcelona,Finanzas,Plataforma digital,Alta,1.99,2.39,306.74,4,1
+I0551,2026-04-07,2026-04,Madrid,Servicios TI,Servidor,Alta,1.25,1.76,187.1,4,1
+I0552,2026-01-12,2026-01,Valencia,Energía,Transformador,Alta,1.65,2.52,191.75,4,1
+I0553,2026-11-24,2026-11,Madrid,Logística,Vehículo,Baja,1.99,2.22,397.1,24,1
+I0554,2026-01-11,2026-01,Madrid,Telecomunicaciones,Nodo de red,Media,2.37,8.28,308.35,12,1
+I0555,2026-03-20,2026-03,Madrid,Finanzas,Plataforma digital,Baja,0.41,0.83,126.71,24,1
+I0556,2026-09-24,2026-09,Madrid,Logística,Vehículo,Baja,4.2,5.37,376.1,24,1
+I0557,2026-11-13,2026-11,Madrid,Telecomunicaciones,Nodo de red,Alta,2.03,3.24,438.39,4,1
+I0558,2026-09-25,2026-09,Bilbao,Industria,Motor,Baja,4.7,15.05,721.44,24,1
+I0559,2026-04-17,2026-04,Valencia,Servicios TI,Servidor,Media,0.96,4.6,160.82,12,1
+I0560,2026-02-26,2026-02,Sevilla,Finanzas,Plataforma digital,Media,0.82,3.11,203.94,12,1
+I0561,2026-02-21,2026-02,Bilbao,Finanzas,Plataforma digital,Alta,2.66,3.01,338.39,4,1
+I0562,2026-01-26,2026-01,Madrid,Energía,Transformador,Alta,2.35,5.19,456.06,4,0
+I0563,2026-08-07,2026-08,Valencia,Telecomunicaciones,Nodo de red,Alta,0.16,0.55,123.53,4,1
+I0564,2026-06-18,2026-06,Barcelona,Servicios TI,Servidor,Baja,7.15,10.02,857.14,24,1
+I0565,2026-06-25,2026-06,Madrid,Servicios TI,Servidor,Media,6.77,17.34,830.19,12,0
+I0566,2026-09-02,2026-09,Sevilla,Finanzas,Plataforma digital,Alta,0.77,1.12,145.27,4,1
+I0567,2026-03-23,2026-03,Madrid,Logística,Vehículo,Media,9.81,14.54,857.22,12,0
+I0568,2026-07-14,2026-07,Sevilla,Logística,Vehículo,Alta,4.28,5.24,780.91,4,0
+I0569,2026-03-08,2026-03,Barcelona,Servicios TI,Servidor,Alta,2.74,5.38,263.03,4,0
+I0570,2026-06-10,2026-06,Madrid,Finanzas,Plataforma digital,Baja,16.75,27.75,2357.09,24,0
+I0571,2026-06-23,2026-06,Barcelona,Finanzas,Plataforma digital,Baja,11.29,22.45,1895.09,24,1
+I0572,2026-09-04,2026-09,Barcelona,Finanzas,Plataforma digital,Baja,11.15,14.16,1591.33,24,1
+I0573,2026-11-10,2026-11,Madrid,Finanzas,Plataforma digital,Alta,1.73,3.28,315.17,4,1
+I0574,2026-03-26,2026-03,Madrid,Servicios TI,Servidor,Media,4.15,4.72,338.84,12,1
+I0575,2026-04-25,2026-04,Barcelona,Servicios TI,Servidor,Media,3.78,14.8,540.86,12,0
+I0576,2026-10-21,2026-10,Barcelona,Servicios TI,Servidor,Media,5.35,6.03,965.55,12,1
+I0577,2026-01-10,2026-01,Madrid,Servicios TI,Servidor,Alta,0.71,3.56,145.18,4,1
+I0578,2026-11-06,2026-11,Bilbao,Finanzas,Plataforma digital,Media,9.55,16.08,1515.21,12,0
+I0579,2026-08-22,2026-08,Bilbao,Industria,Motor,Alta,3.95,4.99,494.19,4,0
+I0580,2026-11-14,2026-11,Valencia,Finanzas,Plataforma digital,Baja,6.92,13.4,547.14,24,1
+I0581,2026-04-24,2026-04,Madrid,Industria,Motor,Baja,14.05,34.74,1902.58,24,0
+I0582,2026-02-24,2026-02,Madrid,Energía,Transformador,Media,2.08,2.96,429.13,12,1
+I0583,2026-02-24,2026-02,Madrid,Energía,Transformador,Alta,0.92,1.16,175.75,4,1
+I0584,2026-04-08,2026-04,Valencia,Telecomunicaciones,Nodo de red,Media,0.84,1.31,226.69,12,1
+I0585,2026-03-05,2026-03,Sevilla,Servicios TI,Servidor,Media,10.45,12.02,833.54,12,0
+I0586,2026-09-13,2026-09,Madrid,Finanzas,Plataforma digital,Alta,1.78,3.54,345.23,4,1
+I0587,2026-09-18,2026-09,Sevilla,Energía,Transformador,Baja,14.97,21.04,1136.78,24,1
+I0588,2026-07-18,2026-07,Valencia,Logística,Vehículo,Media,4.37,9.32,960.56,12,1
+I0589,2026-05-08,2026-05,Madrid,Industria,Motor,Media,2.47,8.42,376.42,12,1
+I0590,2026-09-20,2026-09,Madrid,Finanzas,Plataforma digital,Baja,21.69,31.06,4228.19,24,0
+I0591,2026-11-20,2026-11,Madrid,Energía,Transformador,Baja,17.6,25.86,3411.95,24,0
+I0592,2026-03-09,2026-03,Bilbao,Finanzas,Plataforma digital,Alta,2.24,3.27,320.32,4,1
+I0593,2026-03-01,2026-03,Sevilla,Logística,Vehículo,Media,9.2,10.7,1539.97,12,1
+I0594,2026-10-01,2026-10,Madrid,Servicios TI,Servidor,Alta,0.74,3.38,153.13,4,1
+I0595,2026-01-29,2026-01,Madrid,Energía,Transformador,Media,3.77,12.46,323.58,12,0
+I0596,2026-06-01,2026-06,Madrid,Logística,Vehículo,Alta,1.28,2.47,282.29,4,1
+I0597,2026-10-15,2026-10,Sevilla,Finanzas,Plataforma digital,Baja,7.48,20.43,1353.99,24,1
+I0598,2026-05-28,2026-05,Valencia,Telecomunicaciones,Nodo de red,Media,6.33,7.28,1343.04,12,1
+I0599,2026-06-10,2026-06,Bilbao,Telecomunicaciones,Nodo de red,Alta,1.57,4.59,383.11,4,0
+I0600,2026-08-15,2026-08,Sevilla,Finanzas,Plataforma digital,Baja,11.75,25.69,1724.53,24,0

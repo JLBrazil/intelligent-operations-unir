@@ -1,0 +1,12 @@
+test_cost (test_analytics.Tests.test_cost) ... ok
+test_down (test_analytics.Tests.test_down) ... ok
+test_empty (test_analytics.Tests.test_empty) ... ok
+test_filter (test_analytics.Tests.test_filter) ... ok
+test_reject (test_analytics.Tests.test_reject) ... ok
+test_sla (test_analytics.Tests.test_sla) ... ok
+test_top (test_analytics.Tests.test_top) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.023s
+
+OK
